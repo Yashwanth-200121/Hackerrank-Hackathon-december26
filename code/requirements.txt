@@ -1,0 +1,16 @@
+# Core orchestration
+langgraph>=1.3,<2
+langchain-core>=1.9,<2
+# Model providers (install the one you use; all are supported via LLM_PROVIDER)
+langchain-anthropic>=1.9,<2
+langchain-openai>=1.8,<2
+langchain-google-genai>=4.6,<5
+# Config / schemas
+pydantic>=2.14,<3
+pydantic-settings>=2.16,<3
+python-dotenv>=1.2,<2
+# Multimodal creative inspection (video frame sampling, image handling)
+opencv-python-headless>=5.1
+pillow>=13.0
+# Tests
+pytest>=9.2

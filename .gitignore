@@ -1,0 +1,20 @@
+# Secrets and local environment
+code/.env
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+
+# LLM response cache and generated run traces
+code/.cache/
+code/traces/
+
+# Submission artifacts and development transcript (uploaded to HackerRank, not versioned)
+log.txt
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+code.zip
+code.previous.zip
+output.csv
+submission-stage/
